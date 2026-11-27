@@ -1,7 +1,7 @@
 {
   "name": "@rafz/baileys",
   "version": "7.3.2-rafz",
-  "description": "Rafz Baileys all-in: unique scheduler/antidelete/commands/broadcast/A2UI/WASM optional + full interactive newsletter call multi-auth",
+  "description": "Rafz Baileys all-in: unique scheduler/antidelete/commands/broadcast/A2UI/WASM optional + full interactive newsletter call multi-auth + vendored @dnuzi/baileys (VoIP/DTLS/SCTP/SRTP engine, fluent builders, AI rich, keyv auth)",
   "keywords": [
     "whatsapp",
     "js-whatsapp",
@@ -26,13 +26,14 @@
     "FEATURES.md",
     "README.md",
     "WAProto/*",
+    "dnuzi/*",
     "engine-requirements.js",
     "lib/*",
     "scripts/*"
   ],
   "scripts": {
     "preinstall": "node ./engine-requirements.js",
-    "test": "node --test test/",
+    "test": "node --test test/*.test.js",
     "check": "node --check lib/index.js && node -e \"require('./lib')\""
   },
   "dependencies": {
@@ -88,6 +89,9 @@
       "import": "./lib/index.mjs",
       "default": "./lib/index.js"
     },
+    "./dnuzi": "./dnuzi/src/index.js",
+    "./dnuzi/voip": "./dnuzi/src/voip/index.js",
+    "./lib/dnuzi": "./lib/dnuzi.js",
     "./package.json": "./package.json"
   }
 }
