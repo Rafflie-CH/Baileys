@@ -1,7 +1,7 @@
 {
   "name": "@rafz/baileys",
-  "version": "7.3.2-rafz",
-  "description": "Rafz Baileys all-in: unique scheduler/antidelete/commands/broadcast/A2UI/WASM optional + full interactive newsletter call multi-auth + vendored @dnuzi/baileys (VoIP/DTLS/SCTP/SRTP engine, fluent builders, AI rich, keyv auth)",
+  "version": "7.4.0-rafz",
+  "description": "Rafz Baileys all-in: scheduler/antidelete/commands/broadcast/A2UI + interactive newsletter multi-auth + vendored VoIP engine. Hardened unified distribution.",
   "keywords": [
     "whatsapp",
     "js-whatsapp",
