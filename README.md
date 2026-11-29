@@ -445,7 +445,7 @@ sendPresenceUpdate
 
 ## Migration Guide
 
-- Path ./dnuzi di aplikasi dihapus; pakai surface utama
+- Path vendor internal di aplikasi dihapus; pakai surface utama
 - Test lokal → npm run verify
 - Auth multi-file tetap
 
