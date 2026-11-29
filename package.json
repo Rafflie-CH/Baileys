@@ -1,7 +1,7 @@
 {
   "name": "@rafz/baileys",
-  "version": "7.4.0-rafz",
-  "description": "Rafz Baileys all-in: scheduler/antidelete/commands/broadcast/A2UI + interactive newsletter multi-auth + vendored VoIP engine. Hardened unified distribution.",
+  "version": "7.5.0-rafz",
+  "description": "RafzBotz Baileys — WhatsApp Web API library (update terbaru). Multi-device, interactive messages, newsletter, groups, media, store.",
   "keywords": [
     "whatsapp",
     "js-whatsapp",
@@ -14,7 +14,7 @@
     "rafz",
     "baileys"
   ],
-  "homepage": "https://t.me/Rafzhost",
+  "homepage": "https://github.com/Rafflie-CH/Baileys",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Rafflie-CH/Baileys.git"
@@ -23,18 +23,19 @@
   "author": "Rafz",
   "main": "lib/index.js",
   "files": [
-    "FEATURES.md",
     "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
     "WAProto/*",
-    "dnuzi/*",
     "engine-requirements.js",
     "lib/*",
-    "scripts/*"
+    "scripts/*",
+    "Example/*"
   ],
   "scripts": {
     "preinstall": "node ./engine-requirements.js",
-    "test": "node --test test/*.test.js",
-    "check": "node --check lib/index.js && node -e \"require('./lib')\""
+    "verify": "node scripts/verify.js",
+    "check": "node scripts/verify.js"
   },
   "dependencies": {
     "@hapi/boom": "^9.1.3",
@@ -79,7 +80,7 @@
     "node": ">=20.0.0"
   },
   "bugs": {
-    "url": "https://t.me/rafzch"
+    "url": "https://github.com/Rafflie-CH/Baileys/issues"
   },
   "module": "lib/index.mjs",
   "types": null,
@@ -89,9 +90,6 @@
       "import": "./lib/index.mjs",
       "default": "./lib/index.js"
     },
-    "./dnuzi": "./dnuzi/src/index.js",
-    "./dnuzi/voip": "./dnuzi/src/voip/index.js",
-    "./lib/dnuzi": "./lib/dnuzi.js",
     "./package.json": "./package.json"
   }
 }

@@ -1,18 +1,18 @@
 # Changelog
 
-## [7.4.0-rafz] — 2026-11-28
+All notable changes to this project are documented in this file.
+
+## [7.5.0-rafz] — 2026-11-29
+
+### Changed
+- Unified packaging and hygiene pass.
+- Removed internal vendor subtrees and non-runtime artifacts from published tree.
+- Neutral branding (Rafz / RafzBotz).
+- Added `scripts/verify.js` and self-contained CI workflow.
+- Expanded documentation and examples.
 
 ### Security
-- Explicitly rejected auto-follow groups/channels patterns from external forks (hardcoded channel/group follow on connect).
-- Documented rejected features in internal audit notes (not shipped as features).
-
-### Documentation
-- Expanded README coverage for auth, messaging types, groups, newsletter, events, troubleshooting, and best practices.
-- Added smoke test under `smoke/` for offline export + proto roundtrip + socket factory checks.
-
-### Maintenance
-- Version bump and hardening pass over existing unified distribution (dnuzi VoIP + rafz unique layers preserved).
-- Confirmed core public surface ~373 exports remain stable.
+- No automatic follow / mass-join behaviour ships in this distribution.
 
 ### Notes
-- No vendor folder additions named after third-party forks beyond the already-present `dnuzi/` from prior merge.
+- Public surface remains the full multi-device WhatsApp Web API surface (socket, messages, groups, newsletter, media, store, utils).
