@@ -16,3 +16,6 @@ All notable changes to this project are documented in this file.
 
 ### Notes
 - Public surface remains the full multi-device WhatsApp Web API surface (socket, messages, groups, newsletter, media, store, utils).
+
+### Added
+- makeCallSocket facade and generateCallId helper (signaling).

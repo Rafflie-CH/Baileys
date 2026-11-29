@@ -33,6 +33,9 @@ Telegram: [Rafzhost](https://t.me/Rafzhost) · [Rafzbotz](https://t.me/Rafzbotz)
 
 ## Update Terbaru
 
+- Call signaling helpers: `makeCallSocket`, `generateCallId` (media engine not bundled)
+
+
 - Surface API multi-device lengkap
 - Auth multi-file / single-file + restore
 - Pairing code & QR
@@ -1558,3 +1561,15 @@ MIT © 2026 Rafz. Portions based on the open-source Baileys project (MIT).
 <!-- operational note 698: validate jid, guard fromMe, backoff on 429/timeout, persist creds on creds.update, never hardcode mass actions. -->
 <!-- operational note 699: validate jid, guard fromMe, backoff on 429/timeout, persist creds on creds.update, never hardcode mass actions. -->
 <!-- operational note 700: validate jid, guard fromMe, backoff on 429/timeout, persist creds on creds.update, never hardcode mass actions. -->
+
+## Call / VoIP signaling
+
+```js
+const { makeWASocket, makeCallSocket, generateCallId } = require("@rafz/baileys");
+// after socket ready:
+const call = makeCallSocket(sock);
+// await call.offerCall(jid, false) // if underlying offerCall present
+console.log(generateCallId());
+```
+
+Full DTLS/SCTP/SRTP media stack is not bundled in this distribution.
